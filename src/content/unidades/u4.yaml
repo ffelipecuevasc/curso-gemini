@@ -1,4 +1,4 @@
-# Ficha de la Unidad 4. Fuente: unidades-del-curso.md (v5). Bloques en src/content/bloques/u4/.
+# Ficha de la Unidad 4. Fuente: iteración 07-04 (contenido aprobado por el desarrollador, 2026-11-30) y u4-guia-completa.pdf. Bloques en src/content/bloques/u4/.
 numero: 4
 titulo: "Gemini Skills & Proyecto Integrador"
 clase: 4
@@ -7,30 +7,35 @@ nivel: "Principiante → Intermedio"
 avance:
   desde: 75
   hasta: 100
-objetivo: "que cada participante entienda qué son las skills y por qué reemplazan a los Gems, las use y combine, instale dos skills del curso, cree una propia y cierre el bootcamp con un proyecto integrador que use todo lo aprendido."
-objetivoBreve: "Comprender por qué las skills reemplazan a los Gems, instalar dos skills, crear una propia y resolver el proyecto integrador."
+objetivo: "que cada participante entienda qué es una habilidad (skill) de Gemini y por qué reemplaza a los Gems, instale gtd-visual, elija una tarea de su trabajo con 5 filtros, la convierta en su propia habilidad, la pruebe y la ajuste, y la presente a su jefatura en 3 diapositivas en HTML con la marca GTD."
+objetivoBreve: "Crear tu propia habilidad (skill) en Gemini, probarla y presentarla a tu jefatura con gtd-visual."
 miniProyecto:
-  titulo: "Mi caja de herramientas IA"
-  descripcion: "Cada participante termina con al menos 3 skills activas en su cuenta: optimizador-prompts, gtd-visual y una propia. Con ellas resuelve una tarea real de punta a punta."
-entregable: "Skills optimizador-prompts, gtd-visual y una propia instaladas y probadas; proyecto integrador terminado"
+  titulo: "Mi propia habilidad de Gemini"
+  descripcion: "Cada participante elige una tarea que repite en su trabajo, la convierte en una habilidad de Gemini, la prueba con datos ficticios y la combina con gtd-visual para presentarla a su jefatura en 3 diapositivas en HTML con la marca GTD."
+entregable: "Habilidad propia en ZIP y 3 diapositivas en HTML con gtd-visual, enviadas por correo con tu reflexión"
 terminadoCuando:
-  - "Puedo explicar en 2 frases qué es una skill y por qué reemplaza a los Gems."
-  - "optimizador-prompts está instalada; la probé con 3 prompts y la personalicé con una regla propia."
-  - "gtd-visual está instalada y generé con ella una presentación o un dashboard con el logo intacto y cifras verificadas."
-  - "Creé, probé y descargué una skill propia."
-  - "Mi proyecto integrador usa una herramienta de investigación, dos skills y un producto final, e incluye la reflexión de 4 preguntas."
-  - "Usé solo datos ficticios o públicos (o mi calendario personal en la skill de agenda)."
+  - "Explico en 2 frases qué es una habilidad (skill) y por qué reemplaza a los Gems."
+  - "Instalé gtd-visual y generé una presentación en HTML con el logo oficial."
+  - "Elegí mi tarea candidata con los 5 filtros y la escribí en genérico."
+  - "Creé mi habilidad, la probé 3 veces, la ajusté y la descargué en ZIP."
+  - "Combiné mi habilidad con gtd-visual en 3 diapositivas en HTML."
+  - "Envié por correo el ZIP, el HTML y mi reflexión, y usé solo datos ficticios o públicos."
 recursos:
+  - transicion-gems-habilidades-ayuda
   - crear-administrar-skills
   - skills-app-gemini-workspace
   - transicion-gems-skills
   - anuncio-skills
   - formato-skill-md-gemini-enterprise
-  - crear-skills-gemini-cli
 descargas:
+  - u4-guia-completa
+  - gtd-visual
+  - u1-mapa-oportunidades
+  - u1-banco-tareas
+  - plantilla-en-blanco
   - plantilla-analista-planillas
   - plantilla-resumen-ejecutivo
-  - plantilla-mi-semana-laboral
-  - plantilla-en-blanco
-# Texto aprobado por el desarrollador (corrección 15.1, 2026-11-17).
-notaDescargas: "Antes de descargar: las 4 plantillas se llaman `SKILL.md`. Crea en tu computador una carpeta con el nombre de cada plantilla (por ejemplo, `analista-planillas`) y guarda ahí su `SKILL.md`. Así no se mezclan y sabes cuál vas a subir a Gemini."
+  - plantilla-plan-semanal
+  - optimizador-prompts
+# Texto aprobado por el desarrollador (iteración 07-04, 2026-11-30).
+notaDescargas: "Los ZIP se suben a Gemini tal como los descargas, sin descomprimirlos: «Personalizar» → «Habilidades» → «Crear» → «Subir». Las 4 plantillas son puntos de partida para el camino B, y `optimizador-prompts` es opcional, para después del curso."

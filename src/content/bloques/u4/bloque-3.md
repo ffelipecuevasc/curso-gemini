@@ -1,35 +1,34 @@
 ---
 unidad: u4
 numero: 3
-titulo: "Skill 2: gtd-visual (archivos de referencia y flujos guiados)"
-minutos: 25
-microcharlaMin: 3
-practicaMin: 22
+titulo: "Crea tu habilidad"
+minutos: 46
+microcharlaMin: 32
+practicaMin: 14
 sintesis:
-  resumen: "Instala gtd-visual, que pregunta, muestra cuatro estilos en vista previa y produce la pieza con la marca GTD, y verifica el resultado."
-  haras: "Genera una presentación y un dashboard con la marca GTD."
+  resumen: "Mira cómo se crea gtd-visual en vivo, conoce las tres formas de crear una habilidad y crea la tuya con la lista de revisión."
+  haras: "Crea tu habilidad con Gemini o desde una plantilla."
   claves:
-    - "Los archivos de referencia viajan dentro de la skill."
-    - "Verifica logo, contraste y tres cifras contra el CSV."
+    - "El logo va copiado dentro: la IA nunca lo dibuja."
+    - "Revisa el nombre y la descripción antes de pulsar «Crear»."
 prompts:
-  - id: presentacion-gtd-visual
-    titulo: "Presentación"
-    descripcion: "Pide a gtd-visual una presentación para la gerencia con los hallazgos del dataset del trimestre, con la marca GTD."
-    texto: "crea una presentación para la gerencia con los hallazgos del dataset del trimestre, con la marca GTD"
+  - id: inicio-crear-con-gemini
+    titulo: "Prompt de inicio · Crear con Gemini"
+    descripcion: "Pégalo en «Crear con Gemini» y completa los corchetes: Gemini te hará preguntas sobre tu tarea antes de redactar la habilidad."
+    texto: "Quiero crear una habilidad para esta tarea que repito en mi trabajo: [describe la tarea en genérico, sin nombres de clientes, colegas ni empresas]. La hago [cada cuánto]. Antes de crearla, hazme las preguntas que necesites sobre qué información recibe, qué pasos sigue, qué formato debe entregar y qué nunca debe hacer. El nombre debe ir en minúsculas y con guiones. Para probarla usaré solo datos ficticios."
+profundiza:
+  recursos:
+    - crear-administrar-skills
 ---
 
-**Conceptos clave:** esta skill aplica la misma lógica de una skill de marca profesional:
-- primero **pregunta** (modo claro u oscuro, presentación o dashboard, y contenido);
-- luego **muestra 4 estilos** en una vista previa en Canvas;
-- el usuario **elige**;
-- y Gemini **produce** la pieza final con la paleta GTD y el logotipo oficial.
+**Conceptos clave**
+- **Demostración:** el instructor crea gtd-visual en vivo. El logo oficial va copiado dentro de la habilidad: la IA nunca lo dibuja.
+- **Tres formas de crear** («Personalizar» → «Habilidades» → «Crear» ▾):
+  - **Crear con Gemini:** Gemini te hace preguntas y redacta la habilidad contigo (camino A).
+  - **Subir:** partes de una plantilla ZIP y la adaptas a tu tarea (camino B).
+  - **Crear manualmente:** escribes tú cada campo.
+- **Lista de revisión del formato**, antes de pulsar «Crear»: nombre de 1 a 64 caracteres, solo minúsculas, números y guiones; descripción con qué hace y cuándo usarla; instrucciones con qué recibe, qué pasos sigue, qué formato entrega y qué nunca debe hacer; sin nombres de clientes, colegas ni empresas; solo datos ficticios o públicos y sin cifras inventadas.
 
-Lo nuevo frente al optimizador son los **archivos de referencia**: la paleta, los estilos y el SVG del logo viajan dentro de la skill. Así se usan siempre igual y el logo nunca se redibuja.
+**Práctica (ejercicio 3 de la Guía completa):** elige el camino A si partes de cero o el B si una plantilla de Descargas se parece a tu tarea (súbela sin descomprimirla). En el camino A, pega el prompt de inicio y completa los corchetes. Revisa con la lista y pulsa «Crear».
 
-**Práctica**
-1. **Instalar:** Crear → Subir → elegir `gtd-visual.zip` → revisar que se cargaron los archivos de referencia → Crear.
-2. **Presentación:** pedir «crea una presentación para la gerencia con los hallazgos del dataset del trimestre, con la marca GTD» y adjuntar el CSV de la U2. Responder las preguntas, revisar las 4 vistas previas, elegir un estilo y generar.
-3. **Dashboard:** repetir con modo oscuro y producto dashboard.
-4. **Verificar:** el logo intacto, el contraste, 3 cifras contra el CSV y que los filtros funcionen.
-
-**Carril extra:** pedir el mismo contenido en otro estilo y comparar cuál comunica mejor a la gerencia.
+<div data-prompt="inicio-crear-con-gemini"></div>

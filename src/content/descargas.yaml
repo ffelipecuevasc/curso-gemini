@@ -9,16 +9,25 @@
   archivo: /descargas/dataset-ficticio-diccionario.md
 - id: plantilla-analista-planillas
   titulo: "Analista de planillas"
-  archivo: /descargas/plantillas-alumnos/analista-planillas/SKILL.md
+  archivo: /descargas/analista-planillas.zip
 - id: plantilla-resumen-ejecutivo
   titulo: "Resumen ejecutivo"
-  archivo: /descargas/plantillas-alumnos/resumen-ejecutivo/SKILL.md
-- id: plantilla-mi-semana-laboral
-  titulo: "Mi semana laboral"
-  archivo: /descargas/plantillas-alumnos/mi-semana-laboral/SKILL.md
+  archivo: /descargas/resumen-ejecutivo.zip
 - id: plantilla-en-blanco
-  titulo: "Libre"
-  archivo: /descargas/plantillas-alumnos/plantilla-en-blanco/SKILL.md
+  titulo: "Plantilla en blanco"
+  archivo: /descargas/plantilla-en-blanco.zip
+- id: plantilla-plan-semanal
+  titulo: "Plan semanal"
+  archivo: /descargas/plan-semanal.zip
+- id: u4-guia-completa
+  titulo: "Guía completa · Sección Práctica U4"
+  archivo: /descargas/u4-guia-completa.pdf
+- id: gtd-visual
+  titulo: "gtd-visual · habilidad con la marca GTD"
+  archivo: /descargas/gtd-visual.zip
+- id: optimizador-prompts
+  titulo: "Optimizador de prompts (opcional)"
+  archivo: /descargas/optimizador-prompts.zip
 - id: u1-guia-completa
   titulo: "Guía completa · Sección Práctica U1"
   archivo: /descargas/u1-guia-completa.pdf

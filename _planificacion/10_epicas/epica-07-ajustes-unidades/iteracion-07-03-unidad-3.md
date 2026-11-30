@@ -1,7 +1,7 @@
 # Iteración 07-03 · Unidad 3: dos mitades, cuenta corporativa, fecha neutral y prácticas de la Guía completa
 
 - **Épica:** 07 · Ajustes de contenido por unidad
-- **Estado:** En revisión
+- **Estado:** Terminada (U3 publicada completa, dicho por el desarrollador el 2026-11-25; no verificado por el agente)
 - **Rama sugerida:** iteracion/07-03-unidad-3
 - **Depende de:** 07-02 (Terminada el 2026-11-24, dicho por el desarrollador)
 - **Especificación:** —

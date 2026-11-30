@@ -1,17 +1,19 @@
 ---
 unidad: u4
 numero: 0
-titulo: "Repaso y brief del cierre"
-minutos: 5
-microcharlaMin: 2
-practicaMin: 3
+titulo: "Repaso, brief y paso a la práctica"
+minutos: 6
+microcharlaMin: 6
+practicaMin: 0
 sintesis:
-  resumen: "Repasa cómo tu plantilla, tu marca y tu chat de las unidades anteriores se convierten hoy en herramientas reutilizables y conoce la meta del día."
-  haras: "Revisa el recorrido y la meta: tres skills funcionando."
+  resumen: "Repasa lo que hiciste en las tres unidades anteriores, conoce la meta del día, las reglas y cómo usar la Guía completa."
+  haras: "Conoce la meta: tu propia habilidad, presentada a tu jefatura."
   claves:
-    - "Hoy conviertes lo que ya creaste en herramientas reutilizables."
-    - "Al terminar tendrás tres skills funcionando."
+    - "Hoy conviertes una tarea que repites en una habilidad."
+    - "Solo datos ficticios o públicos y entrega por correo."
 ---
 
-- Repaso: en la U1 creaste tu plantilla de prompt; en la U2, tu bloque de marca; en la U3, la configuración del chat. **Hoy los conviertes en herramientas reutilizables.**
-- Brief: «Al final de la clase tendrás 3 skills funcionando y resolverás una tarea real con ellas».
+- **Repaso:** en la U1 escribiste prompts y armaste tu Mapa de oportunidades; en la U2 creaste piezas con la marca GTD; en la U3 armaste un cuaderno con fuentes. **Hoy conviertes una tarea que repites en una herramienta.**
+- **Meta del día:** crear tu propia habilidad (skill) de Gemini, probarla y presentarla a tu jefatura en 3 diapositivas con la marca GTD.
+- **Reglas:** trabajas con tu cuenta corporativa de GTD en gemini.google.com, desde el navegador. Usa solo datos ficticios o públicos y describe tu tarea en genérico, sin nombres de clientes, colegas ni empresas. Al final envías todo por correo, solo al instructor.
+- **Guía completa (Descargas):** tiene 5 ejercicios en orden. Cada bloque te dice qué ejercicio sigues; los pasos y «Cómo sé que lo hice bien» están en la Guía.

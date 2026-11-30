@@ -200,11 +200,11 @@
   titulo: "Formato SKILL.md en Gemini Enterprise"
   sitio: docs.cloud.google.com
   url: https://docs.cloud.google.com/gemini/enterprise/docs/skills
-- id: crear-skills-gemini-cli
+- id: transicion-gems-habilidades-ayuda
   tipo: documento
-  titulo: "Crear skills en Gemini CLI"
-  sitio: geminicli.com
-  url: https://geminicli.com/docs/cli/creating-skills/
+  titulo: "Transición de Gems a habilidades (Ayuda de Gemini)"
+  sitio: support.google.com
+  url: https://support.google.com/gemini/answer/18560919
 - id: video-google-io-2024-keynote
   tipo: video
   titulo: "Google Keynote (Google I/O '24)"

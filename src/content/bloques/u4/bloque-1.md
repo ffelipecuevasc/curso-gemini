@@ -1,38 +1,38 @@
 ---
 unidad: u4
 numero: 1
-titulo: "De Gems a Skills: qué son, por qué cambian y cómo se usan"
-minutos: 12
-microcharlaMin: 3
-practicaMin: 9
+titulo: "De Gems a habilidades e instala gtd-visual"
+minutos: 14
+microcharlaMin: 6
+practicaMin: 8
 sintesis:
-  resumen: "Qué es una skill, por qué reemplaza a los Gems, cómo se estructura un SKILL.md y cómo crearla, activarla y desactivarla desde Personalizar."
-  haras: "Crea una skill desde una plantilla y pruébala dentro del chat."
+  resumen: "Qué es una habilidad (skill), en qué se diferencia de un Gem, cómo se llama con «@» y qué pasa con los Gems de empresa."
+  haras: "Instala gtd-visual y genera tu primera presentación en HTML."
   claves:
-    - "La descripción decide cuándo Gemini activa la skill."
-    - "Más de dos repeticiones: conviértela en skill."
+    - "Una habilidad se llama con «@» en cualquier conversación."
+    - "Todo pedido a gtd-visual termina en «Entrégala en HTML»."
+prompts:
+  - id: prueba-gtd-visual
+    titulo: "Prueba de gtd-visual"
+    descripcion: "Primer pedido a gtd-visual: 3 diapositivas para la jefatura con un informe ficticio. Pégalo después de elegir gtd-visual con «@»."
+    texto: "Crea una presentación de 3 diapositivas con la marca GTD para la jefatura sobre este informe ficticio: Red Sur inspeccionó 42 de 48 nodos en el trimestre, hubo 2 cortes no programados que sumaron 95 minutos y el presupuesto se ejecutó en un 87 %. Entrégala en HTML."
 profundiza:
   recursos:
-    - crear-administrar-skills
+    - transicion-gems-habilidades-ayuda
     - transicion-gems-skills
     - skills-app-gemini-workspace
     - anuncio-skills
 ---
 
 **Conceptos clave**
-- **Qué es una skill:** instrucciones personalizadas reutilizables, con archivos opcionales, que Gemini aplica en los chats. Se usan de forma automática cuando encajan con la tarea, o cuando el usuario las elige.
-- **Por qué Google reemplaza los Gems:**
-  - **Se usan dentro del mismo chat**, sin abrir otra ventana como pasaba con los Gems.
-  - **Se combinan:** varias skills en un mismo pedido (por ejemplo, un estilo de escritura más lineamientos de marca), y una skill puede llamar a otra.
-  - **Formato abierto `SKILL.md`** (Markdown), portable entre herramientas compatibles con el estándar.
-  - **Funcionan en más lugares:** la app de Gemini, las apps de Workspace y Gemini Enterprise. Ojo: no se sincronizan entre esos lugares.
-- **Calendario:** los Gems pasaron a Configuración el 17-nov-2026 y se pueden seguir usando. En cuentas personales se migran automáticamente a skills en borrador. En cuentas Business y Enterprise desaparecen no antes del 1-mar-2027.
-- **Anatomía de una skill:** un archivo `SKILL.md` con un encabezado (nombre en minúsculas con guiones y una **descripción**) y luego las instrucciones en Markdown. Opcionalmente lleva archivos de referencia (texto, PDF, planillas, imágenes, SVG) o scripts sin acceso a internet. **La descripción es la clave:** con ella Gemini decide cuándo activar la skill.
+- **Qué es una habilidad (skill):** instrucciones guardadas que Gemini sigue cada vez que la llamas, con archivos opcionales, como un logo. Así no repites las mismas reglas en cada pedido.
+- **En qué se diferencia de un Gem:** se usa dentro de la misma conversación, sin abrir otra ventana, y se puede combinar con otras habilidades en un mismo pedido.
+- **Cómo se llama:** escribe «@» en la conversación y elige la habilidad de la lista.
+- **Dónde están:** barra lateral «Personalizar» → pestaña «Habilidades».
+- **Qué pasa con los Gems:** en las cuentas de empresa dejan de usarse no antes del 1-03-2027 y se migran a habilidades.
 
-**Práctica**
-1. Abrir **Personalizar → Skills** y recorrer la página: Recomendadas, Crear, Activar y Desactivar.
-2. Crear una skill desde una **plantilla recomendada** y usarla escribiendo `/` en el chat.
-3. Probar la activación automática: escribir un pedido que calce con la descripción, sin usar `/`.
-4. Desactivarla y comprobar que deja de activarse sola.
+**Práctica (ejercicio 1 de la Guía completa):** descarga `gtd-visual.zip` sin descomprimirlo, súbelo con «Crear» ▾ → «Subir» y comprueba que aparece en «Instalada». Luego abre una «Nueva conversación», escribe «@», elige gtd-visual y pega este prompt. Descarga el HTML y revísalo con «Cómo sé que lo hice bien».
 
-**Para llevarte:** si repites una instrucción más de dos veces, es candidata a skill.
+<div data-prompt="prueba-gtd-visual"></div>
+
+**Regla de oro:** todo pedido a gtd-visual termina en «Entrégala en HTML». Si no lo pides, Gemini puede usar otra herramienta que ignora la marca e inventa un logo.
